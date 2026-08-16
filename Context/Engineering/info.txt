@@ -1,0 +1,19 @@
+Most devs don't know the basics of agentic engineering.
+
+But it's becoming the most important skill in software.
+
+Think of your agent as a junior engineer:
+
+- Prompt engineering is what you tell them.
+- Context engineering is what you hand them.
+- Harness engineering is where they work.
+- Loop engineering is how they keep working without you.
+- Graph engineering is which routes their work is allowed to take.
+
+Or simpler said:
+
+- Prompt is the message.
+- Context is the information.
+- Harness is the environment.
+- Loop is the cycle.
+- Graph is the workflow.
